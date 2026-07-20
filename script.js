@@ -47,7 +47,7 @@ const species = [
     id: "tigersalamander",
     no: "03",
     name: "Tigersalamander",
-    latin: "Ambystoma tigrinum / mavortium",
+    latin: "Ambystoma mavortium mavortium",
     group: "Salamander",
     filters: ["salamander", "land"],
     lifestyle: "Grabender Landbewohner",
@@ -57,13 +57,13 @@ const species = [
     level: "Fortgeschritten",
     bg: "#66562c",
     accent: "#d9b845",
-    pattern: "spots",
-    image: "assets/species/tigersalamander.jpg",
-    lead: "Kräftig gebaut und oft unterirdisch: Sein eigentliches Zuhause ist eine tiefe, formstabile Erdschicht.",
+    pattern: "bands",
+    image: "assets/species/tigersalamander-mavortium.jpg",
+    lead: "Die gebänderte Nominatform fällt durch breite goldgelbe Balken auf dunklem Grund auf. Als grabender Salamander verbringt sie dennoch den Großteil ihrer Zeit unterirdisch.",
     setup: ["Große Grundfläche mit ausbruchssicherem Deckel", "Mindestens handtiefe, grabfähige Lauberde", "Mehrere Korkröhren und kühle Rückzugsorte", "Feuchte und etwas trockenere Zone anbieten"],
     food: "Regenwürmer sind ein ideales Hauptfutter; ergänzt durch geeignete Futterinsekten. Wegen der Neigung zu Übergewicht Körperform und Fütterungsrhythmus beobachten.",
-    warning: "Die Bezeichnung umfasst im Handel teils verschiedene Arten und Unterarten. Wissenschaftlichen Namen und Herkunft der Nachzucht eindeutig klären; keine Vergesellschaftung mit kleineren Tieren.",
-    source: "https://www.caudata.org/cc/species/Ambystoma/A_tigrinum.shtml"
+    warning: "Zeichnung und Gelbanteil variieren individuell. Für eine sichere Zuordnung zu A. m. mavortium sind dokumentierte Herkunft und wissenschaftlicher Name entscheidend; keine Vergesellschaftung mit kleineren Tieren.",
+    source: "https://www.nmherpsociety.org/amphibians/ambystomamavortiummavortium/index.html"
   },
   {
     id: "feuerbauchmolch",
