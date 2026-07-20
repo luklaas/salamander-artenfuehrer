@@ -69,7 +69,7 @@ const species = [
     id: "feuerbauchmolch",
     no: "04",
     name: "Feuerbauchmolch",
-    latin: "Hypselotriton orientalis",
+    latin: "Cynops orientalis",
     group: "Molch",
     filters: ["molch", "wasser"],
     lifestyle: "Überwiegend aquatisch",
@@ -84,7 +84,7 @@ const species = [
     lead: "Klein, leise und wärmeempfindlich. Dichte Wasserpflanzen und ruhiges, kühles Wasser geben Sicherheit.",
     setup: ["Gut bepflanztes, eingefahrenes Aquarium", "Mehrere leicht erreichbare Land- und Ruheplätze", "Geringe Strömung und schattige Bereiche", "Absolut ausbruchssichere Abdeckung"],
     food: "Kleine Regenwurmstücke, Wasserasseln, Enchyträen sowie geeignete Frost- und Lebendfuttertiere. Nicht jedes Tier akzeptiert Pellets zuverlässig.",
-    warning: "Temperaturen über 23 °C vermeiden. Importtiere sind oft geschwächt; verantwortungsvoll ist ausschließlich gesunde, nachvollziehbare Nachzucht mit Quarantäne.",
+    warning: "Temperaturen über 23 °C vermeiden. Importtiere sind oft geschwächt; verantwortungsvoll ist ausschließlich gesunde, nachvollziehbare Nachzucht mit Quarantäne. Taxonomischer Hinweis: In neueren Systematiken wird die Art auch als Hypselotriton orientalis geführt.",
     source: "https://www.caudata.org/cc/species/Cynops/C_orientalis.shtml"
   },
   {
