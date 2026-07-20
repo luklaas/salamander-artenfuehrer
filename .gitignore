@@ -1,0 +1,4 @@
+# Unkomprimierte Generierungsdateien; die Website verwendet optimierte JPEGs.
+assets/species/*.png
+
+.DS_Store

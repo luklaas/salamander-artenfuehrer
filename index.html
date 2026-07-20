@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ein verantwortungsvoller Feldführer zu bekannten Salamandern und Molchen – mit Lebensräumen, Haltungsparametern und Artenschutzhinweisen."
+    />
+    <meta name="theme-color" content="#0c1712" />
+    <title>Caudata — Salamander & Molche verstehen</title>
+    <link rel="preload" href="assets/waldteich-hero.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#arten">Zu den Arten springen</a>
+
+    <header class="site-header" id="start">
+      <a class="brand" href="#start" aria-label="Caudata Startseite">
+        <svg viewBox="0 0 42 42" aria-hidden="true">
+          <path d="M7 23c7-1 7-9 15-10 7-1 12 4 11 9-1 6-9 8-14 5-4-2-5-6-1-8 3-2 7 0 8 3" />
+          <path d="m14 17-4-4m8 1-1-5m-4 14-5 2m12 2-2 5" />
+        </svg>
+        <span>CAUDATA</span>
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#arten">Arten</a>
+        <a href="#kompass">Haltung</a>
+        <a href="#schutz">Artenschutz</a>
+      </nav>
+      <a class="header-cta" href="#arten">Feldführer öffnen <span aria-hidden="true">↘</span></a>
+      <button class="menu-button" type="button" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-shade"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">Feldführer · Ausgabe 01</p>
+          <h1 id="hero-title">Die stille Welt<br />unter dem Moos.</h1>
+          <p class="hero-copy">
+            Salamander und Molche sind keine Tiere zum Anfassen. Sie sind sensible Beobachtungstiere –
+            faszinierend, uralt und anspruchsvoller, als ihr ruhiges Wesen vermuten lässt.
+          </p>
+          <a class="round-link" href="#arten" aria-label="Zu den Arten">
+            <span>Arten<br />entdecken</span><b aria-hidden="true">↓</b>
+          </a>
+        </div>
+        <div class="hero-index" aria-label="Einordnung">
+          <div><span>Ordnung</span><strong>Caudata</strong></div>
+          <div><span>Lebensraum</span><strong>Wasser ↔ Land</strong></div>
+          <div><span>Grundsatz</span><strong>Nachzucht statt Wildfang</strong></div>
+        </div>
+        <p class="image-credit">KI-generierte Naturillustration · keine Artbestimmung</p>
+      </section>
+
+      <section class="manifesto section-shell reveal" aria-label="Einführung">
+        <p class="section-number">01 / PORTRÄTS</p>
+        <div class="manifesto-copy">
+          <h2>Sechs Arten.<br /><em>Sechs eigene Welten.</em></h2>
+          <p>
+            Von kühlen mexikanischen Seen bis zu feuchten Bergwäldern: Gute Haltung beginnt nicht beim
+            Terrarium, sondern beim Verständnis des natürlichen Lebensraums.
+          </p>
+        </div>
+        <div class="taxonomy-note">
+          <span>Salamander</span>
+          <p>Der Oberbegriff umfasst alle Schwanzlurche.</p>
+          <span>Molche</span>
+          <p>Bezeichnet vor allem Arten mit ausgeprägter Wasserphase.</p>
+        </div>
+      </section>
+
+      <section class="species-section" id="arten" aria-labelledby="species-title">
+        <div class="section-shell species-heading reveal">
+          <div>
+            <p class="eyebrow dark">Artenarchiv</p>
+            <h2 id="species-title">Bekannte<br />Charaktere</h2>
+          </div>
+          <p class="species-intro">
+            Filtere nach Tiergruppe oder Lebensweise. Jedes Profil zeigt Richtwerte für adulte Tiere –
+            Herkunft, Alter und Jahreszeit können den Bedarf verändern. Die fotorealistischen Artenbilder
+            sind eigenständig KI-generiert und dienen nicht zur sicheren Artbestimmung.
+          </p>
+        </div>
+
+        <div class="filter-wrap section-shell reveal" role="group" aria-label="Arten filtern">
+          <button class="filter-button active" type="button" data-filter="all">Alle <span>06</span></button>
+          <button class="filter-button" type="button" data-filter="salamander">Salamander <span>03</span></button>
+          <button class="filter-button" type="button" data-filter="molch">Molche <span>03</span></button>
+          <button class="filter-button" type="button" data-filter="wasser">Wasser <span>03</span></button>
+          <button class="filter-button" type="button" data-filter="land">Land <span>03</span></button>
+        </div>
+
+        <div class="species-grid section-shell" id="species-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="care-section" id="kompass" aria-labelledby="care-title">
+        <div class="section-shell care-grid">
+          <div class="care-sticky reveal">
+            <p class="section-number light">02 / HALTUNGSKOMPASS</p>
+            <h2 id="care-title">Erst das Klima.<br /><em>Dann das Tier.</em></h2>
+            <p>
+              Schwanzlurche atmen auch über ihre Haut. Temperatur, Feuchte und Wasserqualität sind daher
+              keine Dekoration, sondern das eigentliche Haltungssystem.
+            </p>
+            <a href="#checkliste" class="text-link">Vor dem Einzug prüfen <span>→</span></a>
+          </div>
+
+          <div class="care-list" id="checkliste">
+            <article class="care-item reveal">
+              <span>01</span>
+              <div>
+                <h3>Kühle dauerhaft sichern</h3>
+                <p>Miss im Sommer, bevor ein Tier einzieht. Viele Arten geraten schon oberhalb von 22–24 °C in Stress.</p>
+              </div>
+              <b aria-hidden="true">THERMO</b>
+            </article>
+            <article class="care-item reveal">
+              <span>02</span>
+              <div>
+                <h3>Feucht, nie sumpfig</h3>
+                <p>Feuchte Rückzugsorte plus trocknere Zonen erlauben dem Tier, selbst zu regulieren. Staunässe fördert Keime.</p>
+              </div>
+              <b aria-hidden="true">HYGRO</b>
+            </article>
+            <article class="care-item reveal">
+              <span>03</span>
+              <div>
+                <h3>Wasser biologisch denken</h3>
+                <p>Eingefahrene Filterung, geringe Strömung und stabile Wasserwerte sind wichtiger als glasklares Aussehen.</p>
+              </div>
+              <b aria-hidden="true">H₂O</b>
+            </article>
+            <article class="care-item reveal">
+              <span>04</span>
+              <div>
+                <h3>Beobachten statt berühren</h3>
+                <p>Hautkontakt stresst, kann die Schutzschicht schädigen und überträgt Stoffe in beide Richtungen. Nur im Notfall anfassen.</p>
+              </div>
+              <b aria-hidden="true">NO·TOUCH</b>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="decision section-shell reveal" aria-labelledby="decision-title">
+        <p class="section-number">03 / VOR DEM EINZUG</p>
+        <div class="decision-layout">
+          <div>
+            <p class="eyebrow dark">60-Sekunden-Check</p>
+            <h2 id="decision-title">Passt ein Schwanzlurch<br />wirklich zu dir?</h2>
+          </div>
+          <form class="check-form" id="self-check">
+            <label><input type="checkbox" name="cool" /><span>Ich kann auch im Hochsommer die Zieltemperatur halten.</span></label>
+            <label><input type="checkbox" name="food" /><span>Lebend- oder Frostfutter und tierärztliche Betreuung sind geklärt.</span></label>
+            <label><input type="checkbox" name="source" /><span>Das Tier stammt nachweislich aus legaler Nachzucht.</span></label>
+            <label><input type="checkbox" name="quarantine" /><span>Quarantäne und strikte Gerätehygiene sind eingeplant.</span></label>
+            <div class="check-result" id="check-result" role="status">
+              <strong>0 / 4</strong>
+              <span>Vier Haken sind der Anfang – kein Ersatz für Sachkunde.</span>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="conservation" id="schutz" aria-labelledby="protection-title">
+        <div class="conservation-photo" role="img" aria-label="Feuersalamander am Waldteich"></div>
+        <div class="conservation-copy reveal">
+          <p class="eyebrow">Artenschutz</p>
+          <h2 id="protection-title">Was draußen lebt,<br />bleibt draußen.</h2>
+          <p>
+            Heimische Amphibien und ihre Lebensstätten sind geschützt. Tiere, Laich oder Larven dürfen
+            nicht aus der Natur entnommen werden. Zusätzlich bedroht der Hautpilz Bsal europäische
+            Schwanzlurche – deshalb gehören Quarantäne und getrennte Geräte zur Verantwortung jedes Halters.
+          </p>
+          <div class="conservation-actions">
+            <a href="https://www.bfn.de/aktuelles/salamanderpest-als-gefaehrdungsursache-fuer-schwanzlurche" target="_blank" rel="noreferrer">Bsal beim BfN <span>↗</span></a>
+            <a href="https://www.bfn.de/artenportraits" target="_blank" rel="noreferrer">Artenporträts <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="sources section-shell" aria-labelledby="sources-title">
+        <div>
+          <p class="section-number">04 / WEITERLESEN</p>
+          <h2 id="sources-title">Verantwortung<br />braucht Wissen.</h2>
+        </div>
+        <div class="source-links">
+          <a href="https://www.caudata.org/cc/species/species.shtml" target="_blank" rel="noreferrer">
+            <span>01</span><div><strong>Caudata Culture</strong><small>Arten- und Haltungsarchiv</small></div><b>↗</b>
+          </a>
+          <a href="https://www.bfn.de/artenportraits" target="_blank" rel="noreferrer">
+            <span>02</span><div><strong>Bundesamt für Naturschutz</strong><small>Schutzstatus & Artenporträts</small></div><b>↗</b>
+          </a>
+          <a href="https://www.dght.de/" target="_blank" rel="noreferrer">
+            <span>03</span><div><strong>DGHT</strong><small>Fachgesellschaft & Sachkunde</small></div><b>↗</b>
+          </a>
+        </div>
+        <p class="medical-note">
+          Die Angaben sind kompakte Orientierungswerte, keine individuelle Haltungs- oder tiermedizinische
+          Beratung. Vor der Anschaffung: aktuelle Rechtslage, Herkunftsnachweis und artspezifische Fachliteratur prüfen.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#start">
+        <svg viewBox="0 0 42 42" aria-hidden="true"><path d="M7 23c7-1 7-9 15-10 7-1 12 4 11 9-1 6-9 8-14 5-4-2-5-6-1-8 3-2 7 0 8 3" /><path d="m14 17-4-4m8 1-1-5m-4 14-5 2m12 2-2 5" /></svg>
+        <span>CAUDATA</span>
+      </a>
+      <p>Ein digitaler Feldführer · Artenbilder eigenständig KI-generiert.</p>
+      <a href="#start">Nach oben ↑</a>
+    </footer>
+
+    <dialog class="species-dialog" id="species-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Profil schließen">×</button>
+      <div id="dialog-content"></div>
+    </dialog>
+  </body>
+</html>
